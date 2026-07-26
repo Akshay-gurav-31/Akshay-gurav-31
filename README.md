@@ -65,13 +65,17 @@ Built and explored **130+ projects** across multiple domains with a learning-by-
 
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Akshay-gurav-31&theme=github-dark&hide_border=true&bg_color=0b1220&color=38bdf8&line=0ea5e9&point=7dd3fc&area=true"/>
 
+<br/><br/>
+
+<img width="95%" src="https://ghchart.rshah.org/39d353/Akshay-gurav-31" alt="Akshay's GitHub Contribution Streak"/>
+
 </div>
 
 ---
 
 ## Experience
 
-### Data Science Intern — Curetopia  
+### Data Science Intern - Curetopia  
 Remote · USA & Switzerland · Jul 2025 – Oct 2025
 
 - Biomedical & AI-focused systems  
@@ -81,7 +85,7 @@ Remote · USA & Switzerland · Jul 2025 – Oct 2025
 
 ---
 
-### Junior Software Engineer Intern — Meta Globals  
+### Junior Software Engineer Intern - Meta Globals  
 
 - Full stack development (Next.js, TypeScript)  
 - LMS system development  
@@ -107,10 +111,10 @@ Remote · USA & Switzerland · Jul 2025 – Oct 2025
 
 ## Achievements
 
-- AIR 73 — National Engineering Championship (IIT Bombay)  
-- Data Science Intern — Curetopia (USA & Switzerland)  
-- Software Engineer Intern — Meta Globals  
-- Vice President — E-Cell  
+- AIR 73 - National Entrepreneurship Cell (IIT Bombay)  
+- Data Science Intern - Curetopia (USA & Switzerland)  
+- Software Engineer Intern - Meta Globals  
+- Ex-Vice President - NEC (National Entrepreneurship Cell)  
 - 9K+ LinkedIn Network  
 - Open Source Contributor  
 - 130+ Projects  
