@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:0b1220,70:0f172a,100:1e3a8a&height=250&section=header&text=Akshay%20Gurav&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=40&stroke=38bdf8&strokeWidth=2&desc=AI%2FML%20Engineer%20%7C%20Deep%20Learning%20%7C%20Data%20Science%20%7C%20LLMs&descAlignY=62&descColor=38bdf8&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:1a0a0a,70:4d0000,100:800000&height=250&section=header&text=Akshay%20Gurav&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=40&stroke=38bdf8&strokeWidth=2&desc=AI%2FML%20Engineer%20%7C%20Deep%20Learning%20%7C%20Data%20Science%20%7C%20LLMs&descAlignY=62&descColor=38bdf8&descSize=17" width="100%"/>
 
 <br/>
 
@@ -147,6 +147,6 @@ Building intelligent systems that transform data into meaningful real-world solu
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,60:0b1220,100:000000&height=120&section=footer&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:800000,60:1a0a0a,100:000000&height=120&section=footer&animation=fadeIn"/>
 
 </div>
